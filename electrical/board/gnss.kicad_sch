@@ -913,133 +913,7 @@
 		(embedded_fonts no)
 	)
 		(symbol "symbol:MIA-M10Q" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 49.53 0) (effects (font (size 1.27 1.27)))) (property "Value" "MIA-M10Q" (at 0 47.752 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "GNSS SiP, LGA 4.5x4.5. Pins: integration manual R05 Table 1" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MANUFACTURER" "u-blox" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "MIA-M10Q_0_1" (rectangle (start -15.24 45.72) (end 15.24 -45.72) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "MIA-M10Q_1_1" (pin passive line (at -17.78 43.18 0) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "B1" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 40.64 0) (length 2.54) (name "V_IO" (effects (font (size 1.27 1.27)))) (number "J4" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 38.1 0) (length 2.54) (name "V_BCKP" (effects (font (size 1.27 1.27)))) (number "J5" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 35.56 0) (length 2.54) (name "VIO_SEL" (effects (font (size 1.27 1.27)))) (number "J6" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 33.019999999999996 0) (length 2.54) (name "VCC_RF" (effects (font (size 1.27 1.27)))) (number "C6" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 27.939999999999998 0) (length 2.54) (name "SDA/PIO2" (effects (font (size 1.27 1.27)))) (number "D1" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 25.4 0) (length 2.54) (name "SCL/PIO3" (effects (font (size 1.27 1.27)))) (number "E1" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 22.86 0) (length 2.54) (name "TX/PIO1" (effects (font (size 1.27 1.27)))) (number "G1" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 20.32 0) (length 2.54) (name "RX/PIO0" (effects (font (size 1.27 1.27)))) (number "H1" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 17.779999999999998 0) (length 2.54) (name "EXTINT/PIO5" (effects (font (size 1.27 1.27)))) (number "A6" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 15.239999999999998 0) (length 2.54) (name "TIMEPULSE/PIO4" (effects (font (size 1.27 1.27)))) (number "A7" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 12.699999999999996 0) (length 2.54) (name "PIO6" (effects (font (size 1.27 1.27)))) (number "F7" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 10.159999999999997 0) (length 2.54) (name "RESET_N" (effects (font (size 1.27 1.27)))) (number "C4" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 7.619999999999997 0) (length 2.54) (name "SAFEBOOT_N" (effects (font (size 1.27 1.27)))) (number "C7" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 5.079999999999998 0) (length 2.54) (name "LNA_EN" (effects (font (size 1.27 1.27)))) (number "H9" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 0.0 0) (length 2.54) (name "RTC_I" (effects (font (size 1.27 1.27)))) (number "A4" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 -2.539999999999999 0) (length 2.54) (name "RTC_O" (effects (font (size 1.27 1.27)))) (number "A5" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 -7.6200000000000045 0) (length 2.54) (name "RSVD_D2" (effects (font (size 1.27 1.27)))) (number "D2" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 -10.160000000000004 0) (length 2.54) (name "RSVD_E2" (effects (font (size 1.27 1.27)))) (number "E2" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 -12.700000000000003 0) (length 2.54) (name "RSVD_F9" (effects (font (size 1.27 1.27)))) (number "F9" (effects (font (size 1.27 1.27))))) (pin passive line (at -17.78 -15.240000000000002 0) (length 2.54) (name "RSVD_G7" (effects (font (size 1.27 1.27)))) (number "G7" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 43.18 180) (length 2.54) (name "RF_IN" (effects (font (size 1.27 1.27)))) (number "B9" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 38.1 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "C1" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 35.56 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "C5" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 33.019999999999996 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "D9" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 30.479999999999997 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "E7" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 27.939999999999998 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "G9" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 25.4 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "J1" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 22.86 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "J2" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 20.32 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "J3" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 17.779999999999998 180) (length 2.54) (name "RSVD" (effects (font (size 1.27 1.27)))) (number "J7" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 12.699999999999996 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "A1" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 10.159999999999997 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "A2" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 7.619999999999997 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "A3" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 5.079999999999998 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "A8" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 2.539999999999999 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "A9" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 0.0 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "B2" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -2.539999999999999 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "B8" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -5.079999999999998 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "C3" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -7.6200000000000045 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "C9" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -10.160000000000004 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "E3" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -12.700000000000003 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "E4" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -15.240000000000002 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "E9" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -17.78 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "F1" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -20.320000000000007 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "F3" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -22.86 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "F4" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -25.400000000000006 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "G3" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -27.939999999999998 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "G4" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -30.480000000000004 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "G5" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -33.019999999999996 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "G6" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -35.56 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "H8" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -38.10000000000001 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "J8" (effects (font (size 1.27 1.27))))) (pin passive line (at 17.78 -40.64 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "J9" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-		(symbol "Device:Antenna"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "AE"
-			(at -1.905 1.905 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Antenna"
-			(at -1.905 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Antenna"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "antenna"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Antenna_0_1"
-			(polyline
-				(pts
-					(xy 0 2.54) (xy 0 -3.81)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 2.54) (xy 0 -2.54) (xy -1.27 2.54)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "Antenna_1_1"
-			(pin input line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "A"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
+		(symbol "symbol:ACAG0301-1575-T" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "AE" (at 0 8.89 0) (effects (font (size 1.27 1.27)))) (property "Value" "ACAG0301-1575-T" (at 0 7.112 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "footprint:Abracon_ACAG0301-1575-T" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://abracon.com/datasheets/ACAG0301-1575-T.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "1575 MHz GPS ceramic chip antenna 3.2x1.6x0.6 mm. Pad 2 feed, pads 1/3 GND. Ground clearance on all layers per Abracon recommended layout." (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MANUFACTURER" "Abracon" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "ACAG0301-1575-T_0_1" (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "ACAG0301-1575-T_1_1" (pin passive line (at -7.62 2.54 0) (length 2.54) (name "FEED" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 2.54 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 0.0 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 	)
 	(text "MIA-M10Q, 1.8 V design (VCC = V_IO, VIO_SEL to GND). u-blox requires 1.8 V +-2%: nPM1300 buck is +-5%,\nso GNSS_1V8 comes from a TPS62840 buck (+-1.5%) off VSYS, EN = GNSS_EN with 1M pull-down (also powers GNSS down).\nTX_READY on PIO6 (F7), configure via CFG-TXREADY. No RTC crystal: RTC_O to GND, RTC_I open. D2-E2 tied.\nUART unused (host link is I2C); SAFEBOOT_N driven from nRF P2.01 for GNSS firmware recovery."
 		(exclude_from_sim no)
@@ -4542,8 +4416,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Antenna")
-		(at 127 55.88 0)
+		(lib_id "symbol:ACAG0301-1575-T")
+		(at 134.62 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4553,7 +4427,7 @@
 		(dnp no)
 		(uuid "fedf416f-8e24-4b2a-82ef-8c27089cbe10")
 		(property "Reference" "AE401"
-			(at 129.54 54.61 0)
+			(at 137.16 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4563,8 +4437,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ACAG0301-1575"
-			(at 129.54 57.15 0)
+		(property "Value" "ACAG0301-1575-T"
+			(at 137.16 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4575,7 +4449,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 55.88 0)
+			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4586,7 +4460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 55.88 0)
+			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4597,7 +4471,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 55.88 0)
+			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4608,7 +4482,7 @@
 			)
 		)
 		(property "Spec" "(TBC)"
-			(at 127 55.88 0)
+			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,9 +4492,9 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "1e3fe3cb-4b0f-431b-bf32-9c5c8e05ca50")
-		)
+		(pin "2" (uuid "eb82f498-80a1-4d12-bd64-76aafca56360"))
+		(pin "1" (uuid "7dd8f361-be2f-4c7d-860e-f6aadb115682"))
+		(pin "3" (uuid "6714120c-15eb-4341-acbb-a50c7644f31e"))
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/1b49e5b7-4948-4efa-81a6-9bfd3dedb7a8"
@@ -4632,4 +4506,84 @@
 	)
 (no_connect (at 50.8 81.28) (uuid "91cd4d60-5ff4-4e69-afe1-5d4456374d94"))
 	(no_connect (at 50.8 83.82) (uuid "1e9ef01a-61a0-46f1-a49d-63123a798f45"))
+	(wire (pts (xy 142.24 63.5) (xy 142.24 60.96)) (stroke (width 0) (type default)) (uuid "1e7d44ff-bbf1-49e7-b069-ac469785764a"))
+	(wire (pts (xy 142.24 60.96) (xy 144.78 60.96)) (stroke (width 0) (type default)) (uuid "eab39d0d-5d21-4952-a850-74bcbbabd92f"))
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "159ed2cc-cac7-43ed-961c-ff246176ec3c")
+		(property "Reference" "#PWR176"
+			(at 144.78 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cea2a25b-722b-4bfa-8ffa-a5f2f32ee40d")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/1b49e5b7-4948-4efa-81a6-9bfd3dedb7a8"
+					(reference "#PWR176")
+					(unit 1)
+				)
+			)
+		)
+	)
 	)

@@ -3853,7 +3853,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uH"
+		(property "Value" "2.2uH DFE201610E-2R2M=P2"
 			(at 95.25 78.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3863,7 +3863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Murata_DFE201610P"
 			(at 92.71 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4113,7 +4113,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uH"
+		(property "Value" "2.2uH DFE201610E-2R2M=P2"
 			(at 95.25 65.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,7 +4123,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Murata_DFE201610P"
 			(at 92.71 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5689,7 +5689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a789044-9795-4574-ae53-352bcd95fcae")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR173"
 			(at 162.56 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5749,7 +5749,7 @@
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
-					(reference "#PWR035")
+					(reference "#PWR173")
 					(unit 1)
 				)
 			)
@@ -6387,7 +6387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5cb69fe4-a698-45ee-b07a-be9be603bc60")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR174"
 			(at 63.5 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6447,7 +6447,7 @@
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
-					(reference "#PWR040")
+					(reference "#PWR174")
 					(unit 1)
 				)
 			)
@@ -6464,7 +6464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "676f2146-db1b-4e18-99a8-a3ef14bc512f")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR175"
 			(at 76.2 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6524,7 +6524,7 @@
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
-					(reference "#PWR041")
+					(reference "#PWR175")
 					(unit 1)
 				)
 			)

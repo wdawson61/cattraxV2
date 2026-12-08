@@ -1,0 +1,33 @@
+Altium Designer Pick and Place Locations
+C:\nordic\applications\reference_layouts\npm1300_caaa\trunk\production_files\npm1300_caaa_config1_pick_and_place.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       05-06-25
+Time:       13:52
+Revision:   37394
+Variant:    No variations
+Units used: mil
+
+Designator Comment      Layer    Footprint                  Center-X(mil) Center-Y(mil) Rotation Description                                                                                                                         
+U1         nPM1300-CAAA TopLayer Nordic_WLCSP-35_308X238X50 0.000         0.000         180      "Li-Ion/Li-Polymer USB-C battery charger with high efficiency buck regulators, LDOs or load switches, LED drivers, TWI and VBUSOUT" 
+L1         2.2µH        TopLayer INDC2016X10N               -193.898      -68.898       90       "Inductor, Irms=2.5A, Isat=2.9A, ±20%, DCR=73mO"                                                                                    
+L2         2.2µH        TopLayer INDC2016X10N               -213.582      50.197        0        "Inductor, Irms=2.5A, Isat=2.9A, ±20%, DCR=73mO"                                                                                    
+C3         10µF         TopLayer CAPC1608X06L               -120.078      51.181        270      "Capacitor, X5R, ±20%"                                                                                                              
+C7         10µF         TopLayer CAPC1608X06L               -120.078      -153.543      270      "Capacitor, X5R, ±20%"                                                                                                              
+C2         10µF         TopLayer CAPC1608X06L               -120.078      -51.181       90       "Capacitor, X5R, ±20%"                                                                                                              
+C8         10µF         TopLayer CAPC1608X06L               -146.653      126.968       180      "Capacitor, X5R, ±20%"                                                                                                              
+R4         150k         TopLayer RESC0603X03L_C             66.929        125.984       90       "Resistor, ±1%, 0.05W"                                                                                                              
+R3         47k          TopLayer RESC0603X03L_C             43.307        125.984       90       "Resistor, ±1%, 0.05W"                                                                                                              
+R2         10k          TopLayer RESC0603X03L_C             -22.638       125.984       270      "Resistor, ±1%, 0.05W"                                                                                                              
+R1         10k          TopLayer RESC0603X03L_C             10.335        125.984       270      "Resistor, ±1%, 0.05W"                                                                                                              
+C13        100nF        TopLayer CAPC0603X03L_C             0.000         80.709        90       "Capacitor, X5R, ±10%, 100nF, 16V"                                                                                                  
+C12        10µF         TopLayer CAPC1608X06L               -32.972       -177.165      0        "Capacitor, X5R, ±20%"                                                                                                              
+C11        10µF         TopLayer CAPC1608X06L               -32.972       -129.921      0        "Capacitor, X5R, ±20%"                                                                                                              
+C10        10µF         TopLayer CAPC1608X06L               66.929        -177.165      180      "Capacitor, X5R, ±20%"                                                                                                              
+C9         10µF         TopLayer CAPC1608X06L               66.929        -129.921      180      "Capacitor, X5R, ±20%"                                                                                                              
+C6         2.2µF        TopLayer CAPC1608X06L               141.732       47.244        180      "Capacitor, Ceramic, X7R, ±10%, 16V"                                                                                                
+C5         1.0µF        TopLayer CAPC1608X06L               141.732       125.984       180      "Capacitor, Ceramic, 1.0µF 10V X5R 0603,±10%"                                                                                       
+C4         10µF         TopLayer CAPC1608X06L               141.732       0.000         180      "Capacitor, X5R, ±20%"                                                                                                              
+C1         1.0µF        TopLayer CAPC1608X06L               141.732       -47.244       180      "Capacitor, Ceramic, 1.0µF 10V X5R 0603,±10%"                                                                                       

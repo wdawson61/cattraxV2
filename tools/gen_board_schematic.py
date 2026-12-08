@@ -125,6 +125,11 @@ ic("nPM1300-CAAA", "U", width=25.4, src="nPM1300 PS v1.3 Table 35 (CSP ball assi
 ic("2450AT42E010B001E", "AE", width=10.16, src="Johanson 2450AT42E010B001E DS rev 6.0",
    left=[("1", "FEED"), ("2", "NC")], right=[("3", "GND"), ("4", "GND")])
 
+# Abracon ACAG0301-1575-T, 1575 MHz chip antenna 3.2 x 1.6 x 0.6 mm. Footprint as built on cattrax.6:
+# pad 2 = feed, pads 1 and 3 = GND (Abracon datasheet rev 01-06-26 p.4 recommended layout).
+ic("ACAG0301-1575-T", "AE", width=10.16, src="Abracon ACAG0301-1575-T; pad 2 feed, 1/3 GND (cattrax.6 footprint)",
+   left=[("2", "FEED")], right=[("1", "GND"), ("3", "GND")])
+
 # SX1262IMLTRT, QFN24 (SX1261/2 DS rev 1.2, Table 2-1)
 ic("SX1262IMLTRT", "U", width=20.32, src="SX1261/2 DS rev 1.2 Table 2-1",
    left=[("1", "VDD_IN"), ("10", "VBAT"), ("11", "VBAT_IO"), None, ("7", "VREG"), ("9", "DCC_SW"),
@@ -326,8 +331,8 @@ S["power"] = [
         "B4": "+1V8", "A4": "LR_VIO", "B5": "GND", "A5": "GND", "A6": "GND"},
      "PS v1.3 Table 35 (WLCSP). LSIN2/LSOUT2 unused -> GND as in Fig 63. NTC -> GND: disable NTC in BCHGDISABLESET. "
      "SHPHLD open (internal 50k pull-up, PS 7.4); ship mode exits on VBUS (dock)."),
-    ind("L101", "2.2uH 0806 DCR<400m", "SW1", "+1V8", fp="", note="PS Table 39"),
-    ind("L102", "2.2uH 0806 DCR<400m", "SW2", "+3V3_RF", fp=""),
+    ind("L101", "2.2uH DFE201610E-2R2M=P2", "SW1", "+1V8", fp="Inductor_SMD:L_Murata_DFE201610P", note="Murata, LCSC C337891; PS Table 19: 2.2uH, DCR<=400m, Isat>350mA"),
+    ind("L102", "2.2uH DFE201610E-2R2M=P2", "SW2", "+3V3_RF", fp="Inductor_SMD:L_Murata_DFE201610P", note="Murata, LCSC C337891"),
     cap("C101", "10uF", "+1V8", fp="c0603"), cap("C102", "10uF", "+3V3_RF", fp="c0603"),
     cap("C103", "10uF", "VSYS", fp="c0603"), cap("C104", "10uF", "VSYS", fp="c0603"),
     cap("C105", "1uF", "VBUS", fp="c0603"), cap("C106", "2.2uF X7R", "VBAT", fp="c0603"),
@@ -439,7 +444,8 @@ S["gnss"] = [
     cap("C404", "DNP", "GNSS_RF", fp="c0201", note="antenna match (tune)"),
     ind("L402", "0R", "GNSS_RF", "GNSS_ANT", fp="l0201", note="antenna match (tune)"),
     cap("C405", "DNP", "GNSS_ANT", fp="c0201", note="antenna match (tune)"),
-    ("AE401", "Antenna", "ACAG0301-1575 (TBC)", "", {"1": "GNSS_ANT"}, ""),
+    ("AE401", "ACAG0301-1575-T", "ACAG0301-1575-T", "", {"2": "GNSS_ANT", "1": "GND", "3": "GND"},
+     "Ground clearance on all layers per Abracon p.4 (draw at layout)."),
 ]
 S["sensors"] = [
     ("U6", "LIS2DW12", "LIS2DW12TR", "", {"9": "+1V8", "10": "+1V8", "1": "I2C_SCL", "4": "I2C_SDA",
