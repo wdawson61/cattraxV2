@@ -1001,7 +1001,7 @@
 	)
 	(sheet
 		(at 299.72 45.72)
-		(size 40.64 35.56)
+		(size 40.64 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1027,7 +1027,7 @@
 			)
 		)
 		(property "Sheetfile" "gnss.kicad_sch"
-			(at 299.72 81.86 0)
+			(at 299.72 86.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1097,6 +1097,7 @@
 				(justify left)
 			)
 		)
+		(pin "GNSS_SAFEBOOT" input (at 299.72 81.28 180) (uuid "a5443b46-77e1-4b57-a60a-2422116a7b17") (effects (font (size 1.27 1.27)) (justify left)))
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045"
@@ -1107,7 +1108,7 @@
 	)
 	(sheet
 		(at 172.72 45.72)
-		(size 45.72 66.04)
+		(size 45.72 71.12)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1133,7 +1134,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 172.72 112.34 0)
+			(at 172.72 117.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1313,6 +1314,7 @@
 				(justify right)
 			)
 		)
+		(pin "GNSS_SAFEBOOT" output (at 218.44 111.76 0) (uuid "a0478f9c-d728-4d3c-8f44-bf1f4a0f52fa") (effects (font (size 1.27 1.27)) (justify right)))
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045"
@@ -1605,6 +1607,10 @@
 			)
 		)
 	)
+	(wire (pts (xy 299.72 81.28) (xy 294.64 81.28)) (stroke (width 0) (type default)) (uuid "a6bff0a7-c80a-495a-8b97-9635292dece7"))
+	(label "GNSS_SAFEBOOT" (at 294.64 81.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dd0fd448-b0f9-4f81-b6ec-aa48a71984e0"))
+	(wire (pts (xy 218.44 111.76) (xy 223.52 111.76)) (stroke (width 0) (type default)) (uuid "29a21375-494d-4b4c-a84a-e71a3c206899"))
+	(label "GNSS_SAFEBOOT" (at 223.52 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ec56920e-364f-4c2b-8da7-2e63bc11f2d3"))
 	(sheet_instances
 		(path "/"
 			(page "1")

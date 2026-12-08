@@ -872,7 +872,7 @@
 		)
 		(embedded_fonts no)
 	)
-		(symbol "symbol:nPM1300-QEAA" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 34.29 0) (effects (font (size 1.27 1.27)))) (property "Value" "nPM1300-QEAA" (at 0 32.512 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "PMIC: charger, 2 bucks, 2 load switches/LDOs, QFN32 5x5 (QEAA). Pins: PS v1.3 Table 34" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MANUFACTURER" "Nordic Semiconductor" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "nPM1300-QEAA_0_1" (rectangle (start -12.7 30.48) (end 12.7 -30.48) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "nPM1300-QEAA_1_1" (pin passive line (at -15.239999999999998 27.94 0) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 25.4 0) (length 2.54) (name "VBUSOUT" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 22.86 0) (length 2.54) (name "CC1" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 20.32 0) (length 2.54) (name "CC2" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 15.24 0) (length 2.54) (name "VBAT" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 12.7 0) (length 2.54) (name "NTC" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 7.620000000000001 0) (length 2.54) (name "VDDIO" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 5.080000000000002 0) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 2.539999999999999 0) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 0.0 0) (length 2.54) (name "SHPHLD" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -5.080000000000002 0) (length 2.54) (name "GPIO0" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -7.620000000000001 0) (length 2.54) (name "GPIO1" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -10.16 0) (length 2.54) (name "GPIO2" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -12.7 0) (length 2.54) (name "GPIO3" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -15.239999999999998 0) (length 2.54) (name "GPIO4" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -20.319999999999997 0) (length 2.54) (name "LED0" (effects (font (size 1.27 1.27)))) (number "25" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -22.860000000000003 0) (length 2.54) (name "LED1" (effects (font (size 1.27 1.27)))) (number "26" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -25.400000000000002 0) (length 2.54) (name "LED2" (effects (font (size 1.27 1.27)))) (number "27" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 27.94 180) (length 2.54) (name "VSYS" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 25.4 180) (length 2.54) (name "PVDD" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 20.32 180) (length 2.54) (name "SW1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 17.78 180) (length 2.54) (name "VOUT1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 15.24 180) (length 2.54) (name "PVSS1" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 12.7 180) (length 2.54) (name "VSET1" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 7.620000000000001 180) (length 2.54) (name "SW2" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 5.080000000000002 180) (length 2.54) (name "VOUT2" (effects (font (size 1.27 1.27)))) (number "32" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 2.539999999999999 180) (length 2.54) (name "PVSS2" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 0.0 180) (length 2.54) (name "VSET2" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -5.080000000000002 180) (length 2.54) (name "LSIN1/VINLDO1" (effects (font (size 1.27 1.27)))) (number "28" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -7.620000000000001 180) (length 2.54) (name "LSOUT1/VOUTLDO1" (effects (font (size 1.27 1.27)))) (number "29" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -10.16 180) (length 2.54) (name "LSIN2/VINLDO2" (effects (font (size 1.27 1.27)))) (number "30" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -12.7 180) (length 2.54) (name "LSOUT2/VOUTLDO2" (effects (font (size 1.27 1.27)))) (number "31" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -17.779999999999998 180) (length 2.54) (name "EP/AVSS" (effects (font (size 1.27 1.27)))) (number "33" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "symbol:nPM1300-CAAA" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 34.29 0) (effects (font (size 1.27 1.27)))) (property "Value" "nPM1300-CAAA" (at 0 32.512 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "PMIC: charger, 2 bucks, 2 load switches/LDOs, WLCSP-35 3.1x2.4 mm (CAAA). Balls: PS v1.3 Table 35; second VBUS/VBAT/VSYS balls (B2/D2/C2) on the top edge" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MANUFACTURER" "Nordic Semiconductor" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "nPM1300-CAAA_0_1" (rectangle (start -12.7 30.48) (end 12.7 -30.48) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "nPM1300-CAAA_1_1" (pin passive line (at -15.239999999999998 27.94 0) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "B1" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 25.4 0) (length 2.54) (name "VBUSOUT" (effects (font (size 1.27 1.27)))) (number "C3" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 22.86 0) (length 2.54) (name "CC1" (effects (font (size 1.27 1.27)))) (number "D5" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 20.32 0) (length 2.54) (name "CC2" (effects (font (size 1.27 1.27)))) (number "B3" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 15.24 0) (length 2.54) (name "VBAT" (effects (font (size 1.27 1.27)))) (number "D1" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 12.7 0) (length 2.54) (name "NTC" (effects (font (size 1.27 1.27)))) (number "D3" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 7.620000000000001 0) (length 2.54) (name "VDDIO" (effects (font (size 1.27 1.27)))) (number "E4" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 5.080000000000002 0) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "E5" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 2.539999999999999 0) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "E3" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 0.0 0) (length 2.54) (name "SHPHLD" (effects (font (size 1.27 1.27)))) (number "D4" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -5.080000000000002 0) (length 2.54) (name "GPIO0" (effects (font (size 1.27 1.27)))) (number "D6" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -7.620000000000001 0) (length 2.54) (name "GPIO1" (effects (font (size 1.27 1.27)))) (number "E6" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -10.16 0) (length 2.54) (name "GPIO2" (effects (font (size 1.27 1.27)))) (number "C5" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -12.7 0) (length 2.54) (name "GPIO3" (effects (font (size 1.27 1.27)))) (number "C4" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -20.319999999999997 0) (length 2.54) (name "LED0" (effects (font (size 1.27 1.27)))) (number "A1" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -22.860000000000003 0) (length 2.54) (name "LED1" (effects (font (size 1.27 1.27)))) (number "A2" (effects (font (size 1.27 1.27))))) (pin passive line (at -15.239999999999998 -25.400000000000002 0) (length 2.54) (name "LED2" (effects (font (size 1.27 1.27)))) (number "A3" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 27.94 180) (length 2.54) (name "VSYS" (effects (font (size 1.27 1.27)))) (number "C1" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 25.4 180) (length 2.54) (name "PVDD" (effects (font (size 1.27 1.27)))) (number "C7" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 20.32 180) (length 2.54) (name "SW1" (effects (font (size 1.27 1.27)))) (number "B7" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 17.78 180) (length 2.54) (name "VOUT1" (effects (font (size 1.27 1.27)))) (number "B6" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 15.24 180) (length 2.54) (name "PVSS1" (effects (font (size 1.27 1.27)))) (number "A7" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 12.7 180) (length 2.54) (name "VSET1" (effects (font (size 1.27 1.27)))) (number "E2" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 7.620000000000001 180) (length 2.54) (name "SW2" (effects (font (size 1.27 1.27)))) (number "D7" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 5.080000000000002 180) (length 2.54) (name "VOUT2" (effects (font (size 1.27 1.27)))) (number "C6" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 2.539999999999999 180) (length 2.54) (name "PVSS2" (effects (font (size 1.27 1.27)))) (number "E7" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 0.0 180) (length 2.54) (name "VSET2" (effects (font (size 1.27 1.27)))) (number "E1" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -5.080000000000002 180) (length 2.54) (name "LSIN1/VINLDO1" (effects (font (size 1.27 1.27)))) (number "B4" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -7.620000000000001 180) (length 2.54) (name "LSOUT1/VOUTLDO1" (effects (font (size 1.27 1.27)))) (number "A4" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -10.16 180) (length 2.54) (name "LSIN2/VINLDO2" (effects (font (size 1.27 1.27)))) (number "B5" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -12.7 180) (length 2.54) (name "LSOUT2/VOUTLDO2" (effects (font (size 1.27 1.27)))) (number "A5" (effects (font (size 1.27 1.27))))) (pin passive line (at 15.239999999999998 -17.779999999999998 180) (length 2.54) (name "AVSS" (effects (font (size 1.27 1.27)))) (number "A6" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 33.02 270) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "B2" (effects (font (size 1.27 1.27))))) (pin passive line (at -2.539999999999999 33.02 270) (length 2.54) (name "VBAT" (effects (font (size 1.27 1.27)))) (number "D2" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 33.02 270) (length 2.54) (name "VSYS" (effects (font (size 1.27 1.27)))) (number "C2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 		(symbol "Device:L"
 		(pin_numbers
 			(hide yes)
@@ -1468,8 +1468,123 @@
 		)
 		(embedded_fonts no)
 	)
+		(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
-	(text "nPM1300 (QFN32). BUCK1 = +1V8 main rail (VSET1 47k). BUCK2 = +3V3_RF (VSET2 390k, on at power-up and\nkept on: SX1262 needs VBAT >= VBAT_IO at all times). SX1262 VBAT_IO = LR_VIO via LOADSW1 (LSIN1 = +1V8), off at\npower-on; FW: enable LOADSW1 only after boot, disable it before ship mode / BUCK2 off. LOADSW2 unused (to GND).\nCharger from VBUS (dock). NTC tied to GND -> disable NTC in BCHGDISABLESET. Buck accuracy is +-5% (PS 6.3.6)."
+	)
+	(text "nPM1300-CAAA (WLCSP-35, PS v1.3 Table 35). BUCK1 = +1V8 main rail (VSET1 47k). BUCK2 = +3V3_RF (VSET2 390k, on at power-up and\nkept on: SX1262 needs VBAT >= VBAT_IO at all times). SX1262 VBAT_IO = LR_VIO via LOADSW1 (LSIN1 = +1V8), off at\npower-on; FW: enable LOADSW1 only after boot, disable it before ship mode / BUCK2 off. LOADSW2 unused (to GND).\nCharger from VBUS (dock); VBUS also exits ship mode. SHPHLD open (internal 50k pull-up). NTC tied to GND -> disable NTC in BCHGDISABLESET. Buck accuracy is +-5% (PS 6.3.6)."
 		(exclude_from_sim no)
 		(at 35.56 25.4 0)
 		(effects
@@ -1572,10 +1687,6 @@
 		(at 50.8 114.3)
 		(uuid "b6524b9b-e33a-495d-904b-085e24526426")
 	)
-	(no_connect
-		(at 50.8 104.14)
-		(uuid "edee34a7-e0fe-4702-94c0-c169a8261f1d")
-	)
 	(wire
 		(pts
 			(xy 101.6 68.58) (xy 109.22 68.58)
@@ -1665,16 +1776,6 @@
 			(type default)
 		)
 		(uuid "48549679-d9fa-495d-9858-ba39c2e1721e")
-	)
-	(wire
-		(pts
-			(xy 30.48 88.9) (xy 50.8 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d3681df-320b-4a8e-9952-c0d32a89fd70")
 	)
 	(wire
 		(pts
@@ -1975,16 +2076,6 @@
 			(justify left bottom)
 		)
 		(uuid "59c41319-cdfa-44af-bc74-f5305a7eb63d")
-	)
-	(label "SHPHLD"
-		(at 33.02 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1332e8b-8e60-4c60-bf5b-afb95426f958")
 	)
 	(label "VBUSOUT"
 		(at 48.26 63.5 180)
@@ -2869,93 +2960,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 30.48 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e3f8f32-6ae2-40a5-a0fe-63fa1f880c86")
-		(property "Reference" "TP101"
-			(at 30.48 84.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SHPHLD"
-			(at 30.48 86.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 30.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ship-mode exit / optional magnet switch"
-			(at 30.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" ""
-			(at 30.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bcecadfd-fc30-47cf-b89d-78e552cc0ff4")
-		)
-		(instances
-			(project "cattraxv2_main"
-				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
-					(reference "TP101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 101.6 52.07 0)
 		(unit 1)
@@ -3632,7 +3636,7 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:nPM1300-QEAA")
+		(lib_id "symbol:nPM1300-CAAA")
 		(at 66.04 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -3652,7 +3656,7 @@
 				)
 			)
 		)
-		(property "Value" "nPM1300-QEAA"
+		(property "Value" "nPM1300-CAAA-R7"
 			(at 66.04 56.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,105 +3710,41 @@
 				)
 			)
 		)
-		(pin "21"
-			(uuid "062b2c45-c07a-4b2d-910e-9cff2b7096f6")
-		)
-		(pin "22"
-			(uuid "7f5328bc-777a-434f-a380-aec6ecc9e445")
-		)
-		(pin "23"
-			(uuid "2056a370-4486-4880-87f0-18b454c348a4")
-		)
-		(pin "24"
-			(uuid "7fa8e0b2-d335-430d-bcc5-0526a6396f70")
-		)
-		(pin "19"
-			(uuid "287da650-6e00-4ddc-917f-d5975fcedb0f")
-		)
-		(pin "18"
-			(uuid "a3e4d8a3-e3bf-442b-bb31-4e3a4e7f5cfb")
-		)
-		(pin "12"
-			(uuid "2b97a5f8-3f1c-4fdf-b56d-31e9632f9d7b")
-		)
-		(pin "13"
-			(uuid "f0ec2dd6-9231-460e-9dc0-6f94108abf70")
-		)
-		(pin "14"
-			(uuid "a8bb1de9-b156-4fc9-b5e2-840c9fab7c61")
-		)
-		(pin "15"
-			(uuid "fb8bac03-2c07-4bdb-b5e1-3707862c184f")
-		)
-		(pin "7"
-			(uuid "12292849-514b-4b57-b5cc-10f57741b706")
-		)
-		(pin "8"
-			(uuid "602a9998-ded0-4119-b049-c89b6df353f4")
-		)
-		(pin "9"
-			(uuid "a03ed0e0-a59c-4405-b2cd-f63fea6197a8")
-		)
-		(pin "10"
-			(uuid "ed1b2cca-7c87-45c1-ac21-7b6f3130f3e7")
-		)
-		(pin "11"
-			(uuid "1d009dc2-a6d0-48cf-a790-bec0dbe8fae7")
-		)
-		(pin "25"
-			(uuid "9547eae1-7f3f-4bd8-a1de-2282955337ac")
-		)
-		(pin "26"
-			(uuid "4d9036e6-9116-4cca-b3a2-806d9652b7fb")
-		)
-		(pin "27"
-			(uuid "798738d3-f7ea-4a68-b375-bd0468b99459")
-		)
-		(pin "20"
-			(uuid "293cb61a-7471-4fb6-a253-bbf7f2b5d065")
-		)
-		(pin "4"
-			(uuid "6d720571-f2a8-4109-978d-515d908d831a")
-		)
-		(pin "3"
-			(uuid "6e52d9ff-43e3-4a51-bb57-f0ee8fb40625")
-		)
-		(pin "1"
-			(uuid "2bf4b4ce-36f7-4e99-bb11-6cb72c8b48fe")
-		)
-		(pin "2"
-			(uuid "e31117e5-2e4e-48f5-a6e5-60eee9600102")
-		)
-		(pin "17"
-			(uuid "ffb63240-4d04-4787-9ff0-2a3dc289faa0")
-		)
-		(pin "5"
-			(uuid "be0722e7-af60-4b37-8d8e-dbbae0295f2f")
-		)
-		(pin "32"
-			(uuid "aeea60f6-28ee-4db9-8a14-4abbc20f9185")
-		)
-		(pin "6"
-			(uuid "a796e14c-1511-4825-a402-c59d97b9175d")
-		)
-		(pin "16"
-			(uuid "ee228667-85ab-4dd3-84a9-6563167fea50")
-		)
-		(pin "28"
-			(uuid "4e6c9d6d-98b7-4493-bbc6-04c1e0ef6189")
-		)
-		(pin "29"
-			(uuid "897cd66b-6d7c-44a5-9bb0-3c2d490ed5df")
-		)
-		(pin "30"
-			(uuid "f2715506-9f0e-44b2-ad3b-98c412523fde")
-		)
-		(pin "31"
-			(uuid "b2c99d79-f9c5-4ce5-abe2-f2601aa9bbfd")
-		)
-		(pin "33"
-			(uuid "ec02ad03-95e4-4c7a-ba1c-0537f0ad8969")
-		)
+		(pin "B1" (uuid "6be1906b-036b-49b0-96a3-1601de3d1426"))
+		(pin "C3" (uuid "43fb3702-9d9c-46b1-982d-3304e3741c76"))
+		(pin "D5" (uuid "73c44834-9025-45ad-a33d-f9019261f17a"))
+		(pin "B3" (uuid "1a6655f4-92f1-45df-a18b-ffecb84bf154"))
+		(pin "D1" (uuid "301e1651-ae1c-4dc5-b545-3db707aa1cab"))
+		(pin "D3" (uuid "ec8f2219-af1d-49dd-a9a6-1086836cd1a8"))
+		(pin "E4" (uuid "701195fb-adf7-465c-b635-9bc84affffda"))
+		(pin "E5" (uuid "25b08210-c665-457e-bbbd-d1e5772b892e"))
+		(pin "E3" (uuid "2e8442bd-44c5-427c-8fe9-38289dc4b82b"))
+		(pin "D4" (uuid "08b3cda6-cc9b-42c4-9276-ffb102b81bf9"))
+		(pin "D6" (uuid "439d9954-15b2-4983-ad46-c56aba0feeba"))
+		(pin "E6" (uuid "23e7b4da-c48b-4ce9-a49d-672e4145a357"))
+		(pin "C5" (uuid "d813c162-f6c4-4ed7-aaa2-5ceafc6e4a18"))
+		(pin "C4" (uuid "700a7835-fbdb-481f-b802-997f64143bc9"))
+		(pin "A1" (uuid "ad888db1-4943-458c-8ed0-0f570c850693"))
+		(pin "A2" (uuid "036bf81d-4525-4cfb-8537-06abb584fd4f"))
+		(pin "A3" (uuid "4f949ded-65fd-4f41-ae6f-39d19316d311"))
+		(pin "C1" (uuid "10f8ee05-6498-44bd-963e-485b9287abfe"))
+		(pin "C7" (uuid "6c296284-db80-4867-8c2f-7d239c55fc8b"))
+		(pin "B7" (uuid "fe28a6ea-c370-4b51-9f2f-8904d25560f4"))
+		(pin "B6" (uuid "dfe5419e-6fc5-4c4b-8653-8b84141a6f6b"))
+		(pin "A7" (uuid "f01ec5ea-a619-4203-9ba3-20834c877b6a"))
+		(pin "E2" (uuid "5fd8c551-a599-4a71-9dc9-4d0b98834011"))
+		(pin "D7" (uuid "62b3ff5a-bb4b-4272-8943-aa36a7cac4fe"))
+		(pin "C6" (uuid "e0594ddf-7e91-4af0-89d1-dc750bc62a27"))
+		(pin "E7" (uuid "113584ec-a5eb-4ecb-8160-7093723bbae4"))
+		(pin "E1" (uuid "59e7b97f-4c93-4b3e-afab-05ef56da9435"))
+		(pin "B4" (uuid "8afbd42e-ba3f-4ee2-9924-b4f0e1f98f68"))
+		(pin "A4" (uuid "0c92aeda-740f-44d3-8157-424be65fba0c"))
+		(pin "B5" (uuid "ab247d16-bddd-4f58-8c28-dc3e61a3243b"))
+		(pin "A5" (uuid "6d9ca893-d3e8-469d-81a9-3e3b62b21eda"))
+		(pin "A6" (uuid "077729fd-63b7-4d5b-af2f-97a7277fb486"))
+		(pin "B2" (uuid "766cc6fe-4e9e-4012-8b77-8d4ec849c639"))
+		(pin "D2" (uuid "7271b2ad-e6d9-4647-a8a4-88382622eed1"))
+		(pin "C2" (uuid "22fbafbc-445e-45d7-af67-fb28c1923c8c"))
 		(instances
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
@@ -5428,4 +5368,1167 @@
 			)
 		)
 	)
-)
+(symbol
+		(lib_id "power:VBUS")
+		(at 137.16 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8526375-8714-4cee-b4dc-4dab1632bfb0")
+		(property "Reference" "#PWR033"
+			(at 137.16 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 137.16 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39a07183-7b2d-4d5f-a830-3fb554a6fc6e")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 137.16 55.88) (xy 137.16 58.42)) (stroke (width 0) (type default)) (uuid "9128032d-eb28-408b-9c9f-e9e49d753c71"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 137.16 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0e81306-2f53-47e8-b468-06587563d227")
+		(property "Reference" "#FLG01"
+			(at 137.16 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 137.16 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6e4e4f5-6ab1-416e-8104-edce2a3f942b")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:VBAT")
+		(at 149.86 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d6945be-3843-4ef2-acde-9be5ec50dabf")
+		(property "Reference" "#PWR034"
+			(at 149.86 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 149.86 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 149.86 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17c4a212-0883-438d-a80f-7e67b25239e3")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 149.86 55.88) (xy 149.86 58.42)) (stroke (width 0) (type default)) (uuid "a36818a0-f4f0-4796-b2a4-370c370acc74"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 149.86 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f02703f-4d97-4fd5-a8c5-0f8e2487005c")
+		(property "Reference" "#FLG02"
+			(at 149.86 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 149.86 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 149.86 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44cf3698-16d1-485e-996e-de329714a710")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:VSYS")
+		(at 162.56 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a789044-9795-4574-ae53-352bcd95fcae")
+		(property "Reference" "#PWR035"
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 162.56 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f53ae5e1-ad77-4107-b490-8d07db364eba")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 162.56 55.88) (xy 162.56 58.42)) (stroke (width 0) (type default)) (uuid "2ddd460d-e8d1-4739-a788-64cde9f5d280"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 162.56 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b176a864-f1da-4c06-a639-86ee7fa17017")
+		(property "Reference" "#FLG03"
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 162.56 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4986787d-a300-4028-917d-c6ae35b89e54")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V8")
+		(at 175.26 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa1514c5-9a54-4d79-86ac-d25d78b8cbb4")
+		(property "Reference" "#PWR036"
+			(at 175.26 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 175.26 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae9257ed-4805-44c6-b173-acd976542cfd")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 175.26 55.88) (xy 175.26 58.42)) (stroke (width 0) (type default)) (uuid "b4d14f07-3617-4af8-a5af-8ff780c911fa"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 175.26 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14d7c586-4e7c-4969-bf44-c6465bf555e6")
+		(property "Reference" "#FLG04"
+			(at 175.26 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 175.26 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf24029b-f511-4eb1-8f9a-cdfdd1d81548")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:+3V3_RF")
+		(at 187.96 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ce1222e-bd67-4200-a67b-cca298acf92d")
+		(property "Reference" "#PWR037"
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_RF"
+			(at 187.96 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e0006a7-4cb8-4029-862f-91ca2baec3ea")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 187.96 55.88) (xy 187.96 58.42)) (stroke (width 0) (type default)) (uuid "4d2794c0-4c75-43fa-9cde-e8a7a1111d2e"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 187.96 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b31fb154-8b5b-497b-991d-7b39841469f2")
+		(property "Reference" "#FLG05"
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 187.96 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9d70fb8-001f-4168-8e07-23611c3f14c4")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 200.66 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66ef61cc-8c58-48cd-99fa-809dd5f9ef3e")
+		(property "Reference" "#FLG06"
+			(at 200.66 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 200.66 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b777c1fe-cd01-4f9f-bcca-9412d8b40364")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 200.66 53.34) (xy 200.66 55.88)) (stroke (width 0) (type default)) (uuid "cac49285-572c-457a-9019-13226eda7f5a"))
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91ab0a47-3930-4392-95a5-e7becff58bbf")
+		(property "Reference" "#PWR038"
+			(at 200.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e539f470-1063-4514-88a8-3dad6cdfee01")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PWR_FLAGs for ERC: these nets are fed from off-board pads (VBUS, VBAT, GND)\nor from nPM1300 outputs through L101/L102 / the VSYS pin, which ERC cannot see as drivers." (exclude_from_sim no) (at 132.08 40.64 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "4c27fda6-821a-4676-bc4b-7e852a8b9f4a"))
+	(symbol
+		(lib_id "power:VBUS")
+		(at 55.88 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "560ae8ef-dd03-4ba5-bf9f-e14bec742bc8")
+		(property "Reference" "#PWR039"
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 55.88 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bf992c1-3009-4d95-b09b-79e4d6f2f98a")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:VBAT")
+		(at 63.5 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5cb69fe4-a698-45ee-b07a-be9be603bc60")
+		(property "Reference" "#PWR040"
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 63.5 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49ca21f4-ac27-4840-aa98-c9a75a4aca4b")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:VSYS")
+		(at 76.2 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "676f2146-db1b-4e18-99a8-a3ef14bc512f")
+		(property "Reference" "#PWR041"
+			(at 76.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 76.2 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2c2b98f-46b7-42f0-84b2-7293d1bf2d9c")
+		)
+		(instances
+			(project "cattraxv2_main"
+				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/6dc581e5-049a-46f4-8803-f96e81b95e2c"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect (at 50.8 88.9) (uuid "34642d37-59e3-4c3b-ade0-7974e0d8ec11"))
+	)

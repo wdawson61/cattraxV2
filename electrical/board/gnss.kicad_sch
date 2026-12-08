@@ -1041,7 +1041,7 @@
 		(embedded_fonts no)
 	)
 	)
-	(text "MIA-M10Q, 1.8 V design (VCC = V_IO, VIO_SEL to GND). u-blox requires 1.8 V +-2%: nPM1300 buck is +-5%,\nso GNSS_1V8 comes from a TPS62840 buck (+-1.5%) off VSYS, EN = GNSS_EN with 1M pull-down (also powers GNSS down).\nTX_READY on PIO6 (F7), configure via CFG-TXREADY. No RTC crystal: RTC_O to GND, RTC_I open. D2-E2 tied."
+	(text "MIA-M10Q, 1.8 V design (VCC = V_IO, VIO_SEL to GND). u-blox requires 1.8 V +-2%: nPM1300 buck is +-5%,\nso GNSS_1V8 comes from a TPS62840 buck (+-1.5%) off VSYS, EN = GNSS_EN with 1M pull-down (also powers GNSS down).\nTX_READY on PIO6 (F7), configure via CFG-TXREADY. No RTC crystal: RTC_O to GND, RTC_I open. D2-E2 tied.\nUART unused (host link is I2C); SAFEBOOT_N driven from nRF P2.01 for GNSS firmware recovery."
 		(exclude_from_sim no)
 		(at 35.56 25.4 0)
 		(effects
@@ -1628,16 +1628,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 81.28) (xy 50.8 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5999da02-c806-4585-b299-be32f019ce7d")
-	)
-	(wire
-		(pts
 			(xy 38.1 116.84) (xy 50.8 116.84)
 		)
 		(stroke
@@ -1757,24 +1747,12 @@
 		(uuid "75c0330a-1475-49c7-a139-ef811aee62c0")
 	)
 	(wire
-		(pts
-			(xy 27.94 96.52) (xy 50.8 96.52)
-		)
+		(pts (xy 48.26 96.52) (xy 50.8 96.52))
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "76dd3cb6-303f-40f7-bb1e-3ac236adf9ac")
-	)
-	(wire
-		(pts
-			(xy 20.32 83.82) (xy 50.8 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7997298b-1e1a-4d16-8ceb-9e95d4361415")
 	)
 	(wire
 		(pts
@@ -2096,16 +2074,6 @@
 		)
 		(uuid "29ffa6d7-7fbb-4863-8880-965b0ec7c7b5")
 	)
-	(label "GNSS_TXD"
-		(at 48.26 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2cafc21f-e6d3-4676-b65f-ffe536f4bf4b")
-	)
 	(label "RSVD_D2E2"
 		(at 48.26 111.76 180)
 		(effects
@@ -2116,16 +2084,7 @@
 		)
 		(uuid "346fd2a6-2a49-4d50-a9e3-d4859dd812a7")
 	)
-	(label "GNSS_SAFEBOOT"
-		(at 48.26 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6919f6a0-baa3-46bb-9ea4-8d5c58084dbe")
-	)
+	(hierarchical_label "GNSS_SAFEBOOT" (shape input) (at 48.26 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ae1be3fc-da2a-410b-ac7d-0a4dd03d21a1"))
 	(label "RSVD_G7"
 		(at 48.26 119.38 180)
 		(effects
@@ -2155,16 +2114,6 @@
 			(justify right bottom)
 		)
 		(uuid "bdb84643-5243-4994-b7ca-909d98317921")
-	)
-	(label "GNSS_RXD"
-		(at 48.26 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bff9cad1-3fce-4fdf-a399-95521ff3fbfe")
 	)
 	(label "GNSS_RF"
 		(at 88.9 60.96 0)
@@ -2759,94 +2708,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 27.94 81.28 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "417d96d5-15a4-4161-a9f5-9ba8865aeaec")
-		(property "Reference" "TP401"
-			(at 27.94 79.25 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNSS_TXD"
-			(at 27.94 81.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 27.94 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" ""
-			(at 27.94 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ffd66529-e1b2-4c05-96ac-146aee731c26")
-		)
-		(instances
-			(project "cattraxv2_main"
-				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/1b49e5b7-4948-4efa-81a6-9bfd3dedb7a8"
-					(reference "TP401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 38.1 64.77 0)
 		(unit 1)
@@ -3281,94 +3142,6 @@
 			(project "cattraxv2_main"
 				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/1b49e5b7-4948-4efa-81a6-9bfd3dedb7a8"
 					(reference "#PWR129")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 27.94 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "79df34e1-48ed-4e5b-8766-aa9e36729d70")
-		(property "Reference" "TP403"
-			(at 27.94 94.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SAFEBOOT_N"
-			(at 27.94 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 27.94 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" ""
-			(at 27.94 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2d296a5-375b-4289-9b97-f186e7605f14")
-		)
-		(instances
-			(project "cattraxv2_main"
-				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/1b49e5b7-4948-4efa-81a6-9bfd3dedb7a8"
-					(reference "TP403")
 					(unit 1)
 				)
 			)
@@ -4769,94 +4542,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 20.32 83.82 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f70a57ac-85cb-458e-bf85-5022ee54c0cf")
-		(property "Reference" "TP402"
-			(at 20.32 81.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNSS_RXD"
-			(at 20.32 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 20.32 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" ""
-			(at 20.32 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf046422-dd45-401c-8a18-0060f825c2cb")
-		)
-		(instances
-			(project "cattraxv2_main"
-				(path "/1280f897-b7c2-49b2-ad35-96b72642a045/1b49e5b7-4948-4efa-81a6-9bfd3dedb7a8"
-					(reference "TP402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Antenna")
 		(at 127 55.88 0)
 		(unit 1)
@@ -4945,4 +4630,6 @@
 			)
 		)
 	)
-)
+(no_connect (at 50.8 81.28) (uuid "91cd4d60-5ff4-4e69-afe1-5d4456374d94"))
+	(no_connect (at 50.8 83.82) (uuid "1e9ef01a-61a0-46f1-a49d-63123a798f45"))
+	)

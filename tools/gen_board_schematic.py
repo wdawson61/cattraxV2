@@ -106,6 +106,25 @@ ic("nPM1300-QEAA", "U", width=25.4, src="nPM1300 PS v1.3 Table 34",
           None, ("28", "LSIN1/VINLDO1"), ("29", "LSOUT1/VOUTLDO1"), ("30", "LSIN2/VINLDO2"),
           ("31", "LSOUT2/VOUTLDO2"), None, ("33", "EP/AVSS")])
 
+# nPM1300-CAAA, WLCSP-35 3.1x2.4 mm, 0.419/0.44 mm pitch (PS v1.3 Table 35). Same left/right pin positions as
+# the QFN symbol so the sheet wiring carries over. The second VBUS/VBAT/VSYS balls (B2/D2/C2) are separate,
+# visible pins on the top edge so each can get its own decoupling. No GPIO4 on the CSP.
+ic("nPM1300-CAAA", "U", width=25.4, src="nPM1300 PS v1.3 Table 35 (CSP ball assignments)",
+   top=[("B2", "VBUS"), None, None, ("D2", "VBAT"), None, None, None, None, ("C2", "VSYS")],
+   left=[("B1", "VBUS"), ("C3", "VBUSOUT"), ("D5", "CC1"), ("B3", "CC2"), None, ("D1", "VBAT"),
+         ("D3", "NTC"), None, ("E4", "VDDIO"), ("E5", "SDA"), ("E3", "SCL"), ("D4", "SHPHLD"),
+         None, ("D6", "GPIO0"), ("E6", "GPIO1"), ("C5", "GPIO2"), ("C4", "GPIO3"), None,
+         None, ("A1", "LED0"), ("A2", "LED1"), ("A3", "LED2")],
+   right=[("C1", "VSYS"), ("C7", "PVDD"), None, ("B7", "SW1"), ("B6", "VOUT1"), ("A7", "PVSS1"),
+          ("E2", "VSET1"), None, ("D7", "SW2"), ("C6", "VOUT2"), ("E7", "PVSS2"), ("E1", "VSET2"),
+          None, ("B4", "LSIN1/VINLDO1"), ("A4", "LSOUT1/VOUTLDO1"), ("B5", "LSIN2/VINLDO2"),
+          ("A5", "LSOUT2/VOUTLDO2"), None, ("A6", "AVSS")])
+
+# Johanson 2450AT42E010B001E, 2.4 GHz above-metal chip antenna, 5.0 x 2.0 x 1.5 mm (DS rev 6.0):
+# pin 1 feed, 2 NC (solder for anchoring), 3 & 4 GND. No ground clearance; needs ~1.5 mm dielectric to ground.
+ic("2450AT42E010B001E", "AE", width=10.16, src="Johanson 2450AT42E010B001E DS rev 6.0",
+   left=[("1", "FEED"), ("2", "NC")], right=[("3", "GND"), ("4", "GND")])
+
 # SX1262IMLTRT, QFN24 (SX1261/2 DS rev 1.2, Table 2-1)
 ic("SX1262IMLTRT", "U", width=20.32, src="SX1261/2 DS rev 1.2 Table 2-1",
    left=[("1", "VDD_IN"), ("10", "VBAT"), ("11", "VBAT_IO"), None, ("7", "VREG"), ("9", "DCC_SW"),
@@ -261,12 +280,13 @@ SHEET_PINS = {
             ("ACC_INT1", "input", "R"), ("GNSS_TXRDY", "input", "R"), ("GNSS_RESET_N", "output", "R"),
             ("GNSS_EXTINT", "output", "R"), ("GNSS_EN", "output", "R"), ("LR_SCK", "output", "R"),
             ("LR_MOSI", "output", "R"), ("LR_MISO", "input", "R"), ("LR_NSS", "output", "R"),
-            ("LR_IRQ", "input", "R"), ("LR_BUSY", "input", "R"), ("LR_NRESET", "output", "R")],
+            ("LR_IRQ", "input", "R"), ("LR_BUSY", "input", "R"), ("LR_NRESET", "output", "R"),
+            ("GNSS_SAFEBOOT", "output", "R")],
     "lora": [("LR_SCK", "input", "L"), ("LR_MOSI", "input", "L"), ("LR_MISO", "output", "L"),
              ("LR_NSS", "input", "L"), ("LR_IRQ", "output", "L"), ("LR_BUSY", "output", "L"),
              ("LR_NRESET", "input", "L"), ("LR_VIO", "input", "L"), ("ANT_915", "passive", "R")],
     "gnss": [("I2C_SDA", "bidirectional", "L"), ("I2C_SCL", "input", "L"), ("GNSS_TXRDY", "output", "L"),
-             ("GNSS_RESET_N", "input", "L"), ("GNSS_EXTINT", "input", "L"), ("GNSS_EN", "input", "L")],
+             ("GNSS_RESET_N", "input", "L"), ("GNSS_EXTINT", "input", "L"), ("GNSS_EN", "input", "L"), ("GNSS_SAFEBOOT", "input", "L")],
     "sensors": [("I2C_SDA", "bidirectional", "L"), ("I2C_SCL", "input", "L"), ("ACC_INT1", "output", "L")],
     "dock": [("UART_TX", "input", "R"), ("UART_RX", "output", "R")],
     "flex_pads": [("ANT_915", "passive", "R")],
@@ -297,14 +317,15 @@ def ind(ref, val, a, b, fp="l0201", note=""):
 
 S = {}
 S["power"] = [
-    ("U2", "nPM1300-QEAA", "nPM1300-QEAA", "", {
-        "21": "VBUS", "22": "VBUSOUT", "23": NC, "24": NC, "19": "VBAT", "18": "GND",
-        "12": "+1V8", "13": "I2C_SDA", "14": "I2C_SCL", "15": "SHPHLD",
-        "7": NC, "8": "PMIC_INT", "9": NC, "10": NC, "11": NC, "25": NC, "26": NC, "27": NC,
-        "20": "VSYS", "4": "VSYS", "3": "SW1", "1": "+1V8", "2": "GND", "17": "VSET1",
-        "5": "SW2", "32": "+3V3_RF", "6": "GND", "16": "VSET2",
-        "28": "+1V8", "29": "LR_VIO", "30": "GND", "31": "GND", "33": "GND"},
-     "PS v1.3 Table 34. LSIN/LSOUT unused -> GND as in Fig 63. NTC -> GND: disable NTC in BCHGDISABLESET."),
+    ("U2", "nPM1300-CAAA", "nPM1300-CAAA-R7", "", {
+        "B1": "VBUS", "B2": "VBUS", "C3": "VBUSOUT", "D5": NC, "B3": NC, "D1": "VBAT", "D2": "VBAT", "D3": "GND",
+        "E4": "+1V8", "E5": "I2C_SDA", "E3": "I2C_SCL", "D4": NC,
+        "D6": NC, "E6": "PMIC_INT", "C5": NC, "C4": NC, "A1": NC, "A2": NC, "A3": NC,
+        "C1": "VSYS", "C2": "VSYS", "C7": "VSYS", "B7": "SW1", "B6": "+1V8", "A7": "GND", "E2": "VSET1",
+        "D7": "SW2", "C6": "+3V3_RF", "E7": "GND", "E1": "VSET2",
+        "B4": "+1V8", "A4": "LR_VIO", "B5": "GND", "A5": "GND", "A6": "GND"},
+     "PS v1.3 Table 35 (WLCSP). LSIN2/LSOUT2 unused -> GND as in Fig 63. NTC -> GND: disable NTC in BCHGDISABLESET. "
+     "SHPHLD open (internal 50k pull-up, PS 7.4); ship mode exits on VBUS (dock)."),
     ind("L101", "2.2uH 0806 DCR<400m", "SW1", "+1V8", fp="", note="PS Table 39"),
     ind("L102", "2.2uH 0806 DCR<400m", "SW2", "+3V3_RF", fp=""),
     cap("C101", "10uF", "+1V8", fp="c0603"), cap("C102", "10uF", "+3V3_RF", fp="c0603"),
@@ -314,14 +335,13 @@ S["power"] = [
     res("R101", "47k 1%", "VSET1", "GND", note="BUCK1 1.8 V at power-on (PS Table 17)"),
     res("R102", "390k 1%", "VSET2", "GND", note="BUCK2 3.3 V at power-on (250-500k, PS Table 18). SEQUENCING: SX1262 needs VBAT_IO(1V8) <= VBAT(3V3_RF) at all times; both bucks start together (tSTRT 1.2 ms) - scope-verify on first boards; FW must never disable BUCK2 while BUCK1 is on"),
     cap("C120", "1uF", "LR_VIO", fp="c0402", note="LOADSW1 output (PS Config 2 uses 1.0 uF). LOADSW1 = SX1262 VBAT_IO, off at power-on (PS 6.4); FW enables after both bucks are up"),
-    ("TP101", "TestPad", "SHPHLD", "", {"1": "SHPHLD"}, "ship-mode exit / optional magnet switch"),
 ]
 S["mcu"] = [
     ("U1", "nRF54L10-QFAA", "nRF54L10-QFAA", "", {
         "1": "XL1", "2": "XL2", "3": NC, "4": NC, "5": "LR_SCK", "6": "LR_MOSI", "7": "LR_MISO",
         "8": "LR_NSS", "9": "LR_IRQ", "39": "GNSS_RESET_N", "40": "GNSS_EXTINT", "41": "UART_TX",
         "42": "UART_RX", "37": "LR_BUSY", "38": "LR_NRESET", "11": "GNSS_EN",
-        "12": NC, "13": NC, "14": NC, "15": NC, "16": NC, "17": NC, "18": "SWO", "19": NC, "20": NC, "21": NC,
+        "12": "GNSS_SAFEBOOT", "13": NC, "14": NC, "15": NC, "16": NC, "17": NC, "18": NC, "19": NC, "20": NC, "21": NC,
         "10": "+1V8", "22": "+1V8", "36": "+1V8", "47": "+1V8", "48": "+1V8",
         "46": "DCC", "45": "DECD", "43": "DECA", "33": "DECA", "34": "XC1", "35": "XC2",
         "31": "RF24_0", "32": "GND", "23": "GNSS_TXRDY", "24": "ACC_INT1", "27": "I2C_SDA",
@@ -337,7 +357,7 @@ S["mcu"] = [
     cap("C209", "2.2nF", "DECA", fp="c0201"),
     ("Y201", "Crystal_GND24", "32MHz CL8pF +-40ppm 2016", "", {"1": "XC1", "3": "XC2", "2": "GND", "4": "GND"}, "no load caps"),
     ("Y202", "Crystal", "32.768kHz 9pF +-20ppm 2012", "", {"1": "XL1", "2": "XL2"}, "no load caps"),
-    res("R201", "1k", "NRST_PIN", "NRESET"), cap("C210", "3.9pF", "NRST_PIN", fp="c0201"),
+    cap("C210", "3.9pF", "NRST_PIN", fp="c0201"),
     ind("L202", "2.7nH LQP03HQ2N7B02", "RF24_0", "RF24_1", fp="l0201"),
     cap("C211", "1.5pF GJM0335C1E1R5WB01", "RF24_1", fp="c0201", note="GND to VSS_PA pin 32 only"),
     ind("L203", "3.5nH LQP03HQ3N5B02", "RF24_1", "RF24_2", fp="l0201"),
@@ -347,10 +367,11 @@ S["mcu"] = [
     cap("C214", "DNP", "RF24_3", fp="c0201", note="antenna match, shunt (tune)"),
     ind("L205", "0R", "RF24_3", "RF24_ANT", fp="l0201", note="antenna match, series (tune)"),
     cap("C215", "DNP", "RF24_ANT", fp="c0201", note="antenna match, shunt (tune)"),
-    ("AE201", "Antenna", "2.4GHz chip antenna (TBD)", "", {"1": "RF24_ANT"}, ""),
+    ("AE201", "2450AT42E010B001E", "2450AT42E010B001E", "", {"1": "RF24_ANT", "2": NC, "3": "GND", "4": "GND"},
+     "Above-metal: no clearance, but cut L2-L5 under it so ground is L6 (~1.4 mm below); pins 3/4 face the board edge."),
     ("TP201", "TestPad", "SWDIO", "", {"1": "SWDIO"}, ""), ("TP202", "TestPad", "SWDCLK", "", {"1": "SWDCLK"}, ""),
-    ("TP203", "TestPad", "nRESET", "", {"1": "NRESET"}, ""), ("TP204", "TestPad", "1V8", "", {"1": "+1V8"}, ""),
-    ("TP205", "TestPad", "GND", "", {"1": "GND"}, ""), ("TP206", "TestPad", "SWO", "", {"1": "SWO"}, ""),
+    ("TP204", "TestPad", "1V8", "", {"1": "+1V8"}, ""),
+    ("TP205", "TestPad", "GND", "", {"1": "GND"}, ""),
 ]
 S["lora"] = [
     ("U7", "SX1262IMLTRT", "SX1262IMLTRT", "", {
@@ -398,7 +419,7 @@ S["gnss"] = [
     ("U3", "MIA-M10Q", "MIA-M10Q", "", dict(
         **{b: "GND" for b in _mia_gnd},
         **{"B1": "GNSS_1V8", "J4": "GNSS_1V8", "J5": NC, "J6": "GND", "C6": NC,
-           "D1": "I2C_SDA", "E1": "I2C_SCL", "G1": "GNSS_TXD", "H1": "GNSS_RXD", "A6": "GNSS_EXTINT",
+           "D1": "I2C_SDA", "E1": "I2C_SCL", "G1": NC, "H1": NC, "A6": "GNSS_EXTINT",
            "A7": NC, "F7": "GNSS_TXRDY", "C4": "GNSS_RESET_N", "C7": "GNSS_SAFEBOOT", "H9": NC,
            "A4": NC, "A5": "GND", "D2": "RSVD_D2E2", "E2": "RSVD_D2E2", "F9": "RSVD_F9", "G7": "RSVD_G7",
            "B9": "GNSS_RF", "C1": NC, "C5": NC, "D9": NC, "E7": NC, "G9": NC, "J1": NC, "J2": NC,
@@ -419,8 +440,6 @@ S["gnss"] = [
     ind("L402", "0R", "GNSS_RF", "GNSS_ANT", fp="l0201", note="antenna match (tune)"),
     cap("C405", "DNP", "GNSS_ANT", fp="c0201", note="antenna match (tune)"),
     ("AE401", "Antenna", "ACAG0301-1575 (TBC)", "", {"1": "GNSS_ANT"}, ""),
-    ("TP401", "TestPad", "GNSS_TXD", "", {"1": "GNSS_TXD"}, ""), ("TP402", "TestPad", "GNSS_RXD", "", {"1": "GNSS_RXD"}, ""),
-    ("TP403", "TestPad", "SAFEBOOT_N", "", {"1": "GNSS_SAFEBOOT"}, ""),
 ]
 S["sensors"] = [
     ("U6", "LIS2DW12", "LIS2DW12TR", "", {"9": "+1V8", "10": "+1V8", "1": "I2C_SCL", "4": "I2C_SDA",

@@ -5,6 +5,9 @@ the linked brief or check.
 
 | Date | Decision | Where it's argued |
 |---|---|---|
+| 2026-11-29 | nPM1300 in WLCSP (nPM1300-CAAA); symbol keeps the QFN pin positions, second VBUS/VBAT/VSYS balls are separate pins on top | `checks/2026-11-29-board-area.md` |
+| 2026-11-29 | 2.4 GHz antenna: Johanson 2450AT42E010B001E (above metal, no clearance); cut L2–L5 under it so L6 is its ground | `checks/2026-11-29-board-area.md` |
+| 2026-11-29 | Test points cut to SWDIO, SWDCLK, 1V8, GND. GNSS SAFEBOOT_N to nRF P2.01; GNSS UART, SWO, nRESET, SHPHLD unconnected | `checks/2026-11-29-board-area.md` |
 | 2026-11-23 | RF switch PE4259 (LCSC C470892) in single-pin mode: VDD = LR_VIO, CTRL = DIO2 via 1 kΩ; replaces SKY13323 + LV1T34/LV1T04 (supersedes 2026-11-20 §5) | `checks/2026-11-20-power-rails.md` §5 (update) |
 | 2026-11-20 | Keep the nPM1300 (nPM1304 not stocked at LCSC; BQ25190 and MAX77654 rejected) | `checks/2026-11-20-power-rails.md` §1 |
 | 2026-11-20 | GNSS on its own TPS62840 1.8 V buck from VSYS, EN = GNSS_EN + 1 MΩ pull-down; replaces the TPS7A20 LDO | `checks/2026-11-20-power-rails.md` §2 |

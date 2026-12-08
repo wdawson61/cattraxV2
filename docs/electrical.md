@@ -93,7 +93,7 @@ geometry; this brief adds the electrical decisions and open work.
     - nRF54L10 centre pad: Nordic's 4 × 4 via array, filled and capped.
     - ANT feed: the via can now go in the ANT pad; a capped via is flat, so it won't wick when
       the flex is hand-soldered.
-    - nPM1300: **WLCSP preferred** (see below); check JLC/LCSC stock for nPM1300-CAAA first.
+    - nPM1300: **WLCSP (nPM1300-CAAA) chosen 2026-11-29** for board area; check JLC/LCSC stock.
   - **nPM1300 WLCSP note (2026-11-11):** now preferred, since via-in-pad is free on 6 layers. JLC can place it. Standard PCBA goes down to 0.35 mm
     BGA pitch, and the WLCSP's pitch is 0.419 mm (columns) × 0.44 mm (rows), ball Ø
     0.195–0.255 mm (nPM1300 PS Table 38). The limit is routing, not assembly: with JLC
@@ -422,7 +422,7 @@ a magnet.
 ## Open items (electrical)
 0. ~~Choose the MCU~~ → nRF54L10-QFAA. ~~Choose the power path~~ → nPM1300. Still to decide:
    magnet wake (reed or Hall on SHPHLD) or dock-only wake.
-1. **Pick the 2.4 GHz chip antenna; check JLC stock first.** Candidates:
+1. ~~Pick the 2.4 GHz chip antenna~~ → Johanson 2450AT42E010B001E, above metal (2026-11-29, `checks/2026-11-29-board-area.md`: cut L2–L5 under it). Still check JLC stock. Candidates were:
    - Johanson 2450AT42E010B, the above-metal type with no keepout. This is the first pick for a
      17 × 20 board, and the board ground sits between it and the neck. Check its efficiency.
    - Johanson 2450AT18B100E (LCSC C2917717), which needs a ground-free strip about 4 mm deep at the
