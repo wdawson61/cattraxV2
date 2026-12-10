@@ -234,7 +234,7 @@ Supersedes the v2 pod, clasp, cap and mould. The tracker case is still v2.
    Test-fit a print on the bottle first.
 2. Measure the real cell with calipers, including the folded protection-circuit end, and update
    `cell_t/w/l` and `lead_allow`.
-3. Design the new tracker case for the 17 × 20 board (possibly slightly larger if layout needs it): flex pass-through, dock contact face, potting
+3. Design the new tracker case for the 17 × 22 board (lengthened from 20 mm on 2026-12-09, 1 mm each end; flex unchanged): flex pass-through, dock contact face, potting
    volume, and the anchor flanges into the band.
    - The flex is at 1.6 mm in the band but under the board it's at about 3 mm (the 3 mm dock
      targets finish flush with the case floor), so it needs a ~1.4 mm jog at each case end wall.

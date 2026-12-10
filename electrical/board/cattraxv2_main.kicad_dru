@@ -1,0 +1,22 @@
+(version 1)
+# JLC06161H-3313 6-layer, 1 oz outer. Limits from JLCPCB multilayer capabilities (2026-12-09).
+(rule "Inner copper to board edge"
+  (layer inner)
+  (constraint edge_clearance (min 0.4mm)))
+(rule "Outer copper to board edge"
+  (layer outer)
+  (constraint edge_clearance (min 0.3mm)))
+(rule "Via hole to hole"
+  (condition "A.Type == 'via' && B.Type == 'via'")
+  (constraint hole_to_hole (min 0.2mm)))
+# nPM1300 WLCSP (U2): via-in-pad (POFV) allowed, small vias, tight clearance
+(rule "U2 WLCSP fan-out"
+  (condition "A.intersectsCourtyard('U2')")
+  (constraint clearance (min 0.09mm))
+  (constraint track_width (min 0.09mm))
+  (constraint via_diameter (min 0.25mm))
+  (constraint hole_size (min 0.15mm)))
+# RF nets: keep other copper back (pour gap), 50 ohm on L1 over L2 GND
+(rule "RF50 clearance to pour"
+  (condition "A.NetClass == 'RF50' && B.Type == 'zone'")
+  (constraint clearance (min 0.25mm)))

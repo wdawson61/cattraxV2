@@ -5,6 +5,8 @@ the linked brief or check.
 
 | Date | Decision | Where it's argued |
 |---|---|---|
+| 2026-12-09 | No holes in the main board. Flex aligned for hand soldering by a printed jig: two Ø1.0 mm holes in the flex at x = −2.5 / +22.5, Ø0.8 mm pins; board located in the case by the four dock targets in their windows, held by the potting | `interface.md` |
+| 2026-12-09 | Main board 17 × 22 mm (was 17 × 20), +1 mm at each end; flex and interface x coordinates unchanged. LoRa tuning parts to 0201; 7 DNP placeholders excluded from the board. nPM1300 WLCSP pads 0.25 mm (JLC min BGA pad; Nordic uses 0.211 with laser microvias), filled via-in-pad on inner balls, ENIG | `interface.md`, `electrical.md` |
 | 2026-11-29 | nPM1300 in WLCSP (nPM1300-CAAA); symbol keeps the QFN pin positions, second VBUS/VBAT/VSYS balls are separate pins on top | `checks/2026-11-29-board-area.md` |
 | 2026-11-29 | 2.4 GHz antenna: Johanson 2450AT42E010B001E (above metal, no clearance); cut L2–L5 under it so L6 is its ground | `checks/2026-11-29-board-area.md` |
 | 2026-11-29 | Test points cut to SWDIO, SWDCLK, 1V8, GND. GNSS SAFEBOOT_N to nRF P2.01; GNSS UART, SWO, nRESET, SHPHLD unconnected | `checks/2026-11-29-board-area.md` |

@@ -229,7 +229,8 @@ geometry; this brief adds the electrical decisions and open work.
   - The flex is soldered to the board.
 - **Flex-to-board soldering (by hand):**
   - Plated holes in the flex pads; pre-tin the board pads.
-  - Tacky flux, pin the alignment holes, Kapton tape.
+  - Tacky flux; seat the board underside-up in the printed jig and the flex on its two pins
+    (alignment holes in the flex only, no board holes; see `interface.md`); Kapton tape.
   - Preheat the board to 100–120 °C, then an iron at 330–350 °C through each hole.
   - Strain-relieve with epoxy or UV glue before potting.
 
@@ -340,7 +341,7 @@ DECA = 43; VSS = 44; DECD = 45; DCC = 46; centre pad VSS = 49.
 **Dropped from the H2 version (history):** the Hall sensor on the GPIO9 boot strap, the USB D+/D− routing
 and the 32 MHz crystal load caps (the nRF54L has internal ones).
 
-## Proposed floorplan (17 × 20 mm, 6 layers, both sides; may grow slightly if layout needs it)
+## Proposed floorplan (17 × 22 mm, 6 layers, both sides; lengthened from 20 mm on 2026-12-09)
 Widened from 15 mm to fit the dock targets; the extra ground also helps the 2.4 GHz and GNSS
 antennas.
 - **Left end:** SX1262 (4 × 4 mm, smaller than the LR1121 it replaces) and the 915 MHz switch

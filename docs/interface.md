@@ -1,8 +1,8 @@
 # Cat collar tracker – shared interface (mechanical ⇄ electrical)
 
 Both sessions treat these as fixed. If one changes, update this section in both briefs.
-All lengths are in mm. "x" is measured along the band from the tracker board's left edge;
-negative x is the antenna side.
+All lengths are in mm. "x" is measured along the band from the tracker board's original left edge
+(the 20 mm board's; the 22 mm board now starts at x = −1.0, see below); negative x is the antenna side.
 
 ## Fit
 - Design neck size is 226 mm circumference, the 72 mm saline-bottle phantom. The tracker sits on
@@ -11,13 +11,17 @@ negative x is the antenna side.
   (circumference 216 … 241 in 5 mm steps).
 
 ## Tracker board
-- 17 × 20 mm, with the 20 mm side along the band. Six layers (JLC06161H-3313, 1.6 mm nominal, ≈1.54 mm built;
+- 17 × 22 mm, with the 22 mm side along the band, spanning x = −1.0 … 21.0 (2026-12-09: lengthened from
+  20 mm by 1 mm at each end for parts area; the flex and every x below are unchanged). Six layers (JLC06161H-3313, 1.6 mm nominal, ≈1.54 mm built;
   0.1 mm L1–L2 prepreg to match Nordic's reference), parts on both sides (JLC Standard PCBA). It was 15 mm wide before the dock targets moved onto the board.
 - The underside keeps an 8 mm-wide strip, centred across the board, free of parts. Parts go only in
   the 4.5 mm strips either side of it.
 - **Dock contacts:** four SMT gold targets on the underside, two in each side strip, with an
   asymmetric (keyed) pattern. They are about 3.2 mm in diameter and 3 mm tall; the case floor is
   set so they finish flush with the outside of the case.
+  Positions in the board layout (2026-12-09; x as above, y north positive): GND (13.8, +6.25),
+  VBUS (18.985, +6.25), DOCK_TX (1.1, −6.25), DOCK_RX (6.5, −6.25). Measured from the board centre
+  (x − 10): GND (+3.8, +6.25), VBUS (+8.985, +6.25), DOCK_TX (−8.9, −6.25), DOCK_RX (−3.5, −6.25).
 - Flex pads on the board underside:
   | Pad | x range | y range |
   |---|---|---|
@@ -65,7 +69,11 @@ see `claude/note_to_electrical_2026-11-12.md` and `claude/hall_sensor_datasheet_
     PI stiffener over x = 109–115.5.
 - **Planned additions, not yet drawn:**
   - plated 0.5–0.6 mm holes in each flex pad, for soldering through the flex (4–6 in GND);
-  - two 0.8 mm non-plated alignment holes, matched by holes in the board.
+  - two Ø1.0 mm non-plated alignment holes in the flex only, on the centreline at x = −2.5 and
+    x = +22.5 (1.5 mm past each board end; the antenna copper clears the first one as it does the key
+    holes; the GND copper on the power arm is cut back round the second). **No holes in the board**
+    (2026-12-09): a printed soldering jig holds the board underside-up in a pocket and the flex on
+    two Ø0.8 mm pins through these holes.
 - Source: `flex_strip.py` produces `flex_strip.png` and `flex_strip.dxf` (layers EDGE, TOP_CU,
   BOT_CU, HOLES, BOARD, PARTS; 1 unit = 1 mm). **Not yet updated for the changes above.**
   Mechanical model of the pod section: `cad_v3_pod/sensor_h.py`.

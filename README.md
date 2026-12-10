@@ -2,7 +2,7 @@
 
 LoRa + GNSS cat collar tracker for a 26-acre property (gateway: RAK7289V2 on TTN).
 
-V2 is a clean start: nRF54L10 + SX1262 + MIA-M10Q + nPM1300 on a 17 × 20 mm six-layer board,
+V2 is a clean start: nRF54L10 + SX1262 + MIA-M10Q + nPM1300 on a 17 × 22 mm six-layer board,
 a dipole and power arm on a single flex strip cast into a silicone band, and a curved
 LiPo cast into a pod on the band. The previous design (STM32/Murata 1SJ, board "cattrax.6")
 is archived in [wdawson61/cattrax](https://github.com/wdawson61/cattrax).

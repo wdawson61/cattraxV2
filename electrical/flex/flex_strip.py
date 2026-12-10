@@ -13,7 +13,7 @@ import ezdxf
 # ---------------- geometry (mm) ----------------
 W = 8.0                    # flex width
 pull = 0.5                 # copper pull-back from the flex edge
-board_l, board_w = 20.0, 17.0
+board_l, board_w = 20.0, 17.0   # flex reference length (old board); the 22 mm board spans -1 .. 21
 # adjustment holes for the pinned cap (from the board edge; must match band_mould.py)
 adj_s0, adj_n, adj_pitch, adj_hole = 74.5, 7, 5.0, 2.1
 left_band = adj_s0 + (adj_n - 1)*adj_pitch + 18.0 - 2.0   # flex ends 2 mm short of the band's tail end
@@ -40,7 +40,7 @@ def R(layer, x0, x1, y0, y1, label=None): rects.append((layer, x0, x1, y0, y1, l
 def C(layer, x, y, d): circles.append((layer, x, y, d))
 
 R("EDGE", x_L, x_R, -W/2, W/2)
-R("BOARD", 0, board_l, -board_w/2, board_w/2, "tracker PCB 17 x 20 (above flex)")
+R("BOARD", -1.0, board_l + 1.0, -board_w/2, board_w/2, "tracker PCB 17 x 22 (above flex)")
 # antenna arm: solid copper, top layer, from the ANT pad out to arm_cu
 R("TOP_CU", -arm_cu, 3.6, -W/2 + pull, W/2 - pull)
 # counterpoise arm: GND bottom layer from under the board to the beads; VBAT trace on top
