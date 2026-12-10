@@ -443,7 +443,7 @@ S["gnss"] = [
     res("R402", "0R", "RSVD_G7", "GND", note="IM: crystal-variant compatibility"),
     cap("C404", "DNP", "GNSS_RF", fp="c0402", note="antenna match (tune)"),
     ind("L402", "0R", "GNSS_RF", "GNSS_ANT", fp="l0402", note="antenna match (tune)"),
-    cap("C405", "DNP", "GNSS_ANT", fp="c0402", note="antenna match (tune)"),
+    cap("C405", "DNP", "GNSS_ANT", fp="c0201", note="antenna match, shunt at antenna (tune; Abracon EVB: 5.6 nH shunt + 2.4 nH series)"),
     ("AE401", "ACAG0301-1575-T", "ACAG0301-1575-T", "", {"2": "GNSS_ANT", "1": "GND", "3": "GND"},
      "Ground clearance on all layers per Abracon p.4 (draw at layout)."),
 ]
